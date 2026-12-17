@@ -15,7 +15,7 @@
   // Contact form, order requests and booking requests are delivered via Formspree (https://formspree.io).
   // Create a form for info@byhailey.us.com and paste its ID here, e.g. 'xyzabcde'.
   // Until this is set, both forms open the visitor's email app instead.
-  var FORMSPREE_FORM_ID = '';
+  var FORMSPREE_FORM_ID = 'xpprlgyv';
   var MAX_QTY = 10;
 
   // Stripe checkout helper (the Cloudflare Worker in checkout-worker/worker.js).
