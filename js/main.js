@@ -184,10 +184,10 @@
 
   // ---------------------------------------------------------------- chrome
 
-  function brandHtml() {
+  function brandHtml(sub) {
     return '<a class="brand" href="index.html" aria-label="By Hailey — home">' +
       '<span class="brand-mark">' + ICONS.diamond + '</span>' +
-      '<span class="brand-name"><b>By Hailey</b><small>Auto Care</small></span></a>';
+      '<span class="brand-name"><b>By Hailey</b><small>' + (sub || 'Auto Care') + '</small></span></a>';
   }
 
   function renderHeader() {
@@ -238,7 +238,7 @@
     footer.innerHTML =
       '<div class="wrap"><div class="glass footer-panel">' +
       '<div class="footer-grid">' +
-      '<div>' + brandHtml() +
+      '<div>' + brandHtml('Inc.') +
       '<p style="margin-top:18px">We sell professional-grade car care products, shipped nationwide, and offer auto detailing services in Florida — mobile or drop-off.</p></div>' +
       '<div><h4>Explore</h4><ul>' +
       NAV.map(function (n) { return '<li><a href="' + n.href + '">' + n.label + '</a></li>'; }).join('') +
@@ -256,6 +256,7 @@
       '</div>' +
       '<div class="footer-bottom">' +
       '<span>Copyright &copy; ' + BUSINESS.name + ' 2026. All rights reserved.</span>' +
+      '<span>' + BUSINESS.name + ' &middot; ' + BUSINESS.city + ' &middot; Business ID ' + BUSINESS.businessId + '</span>' +
       '</div>' +
       '</div></div>';
     document.body.appendChild(footer);
@@ -594,6 +595,7 @@
         '<section class="glass glass-pad" id="checkout" aria-label="Checkout" style="margin-top:clamp(16px,2.5vw,32px)">' +
         '<h2 style="font-size:1.9rem">Checkout</h2>' +
         '<p style="font-size:.95rem">Send us your order and shipping details. We&rsquo;ll reply within one business day with your total, including shipping, and a secure way to pay. Your order ships as soon as payment is received.</p>' +
+        '<p class="muted" style="font-size:.82rem">Sold and shipped by ' + BUSINESS.name + '.</p>' +
         '<form id="checkout-form" class="form-grid" novalidate>' +
         field('name', 'Full name', 'type="text" autocomplete="name" required maxlength="120"') +
         field('email', 'Email', 'type="email" autocomplete="email" required maxlength="200"') +
@@ -663,7 +665,7 @@
         '<div class="summary-row total"><span>Estimated total</span><span>' + moneyExact(subtotal + shipping) + '</span></div>' +
         '<button class="btn btn-block" type="button" id="stripe-checkout" style="margin-top:22px">' + ICONS.lock.replace('<svg', '<svg width="14" height="14"') + ' Secure checkout</button>' +
         '<p class="form-status" id="checkout-status" role="alert"></p>' +
-        '<div class="pay-note">' + ICONS.lock + '<span>Payments are processed securely by Stripe. We never see or store your card details.</span></div>' +
+        '<div class="pay-note">' + ICONS.lock + '<span>Sold and shipped by ' + BUSINESS.name + '. Payments are processed securely by Stripe. We never see or store your card details.</span></div>' +
         '<p class="muted center" style="font-size:.8rem;margin-top:14px">Express shipping and a gift note can be added at checkout. By checking out you agree to our <a href="terms.html" style="border-bottom:1px solid var(--line)">Terms</a> and <a href="returns.html" style="border-bottom:1px solid var(--line)">Return Policy</a>.</p>';
     }
 
