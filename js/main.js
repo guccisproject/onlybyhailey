@@ -39,7 +39,7 @@
 
   var NAV = [
     { href: 'index.html', label: 'Home', page: 'home' },
-    { href: 'products.html', label: 'Shop', page: 'products' },
+    { href: 'products.html', label: 'Products', page: 'products' },
     { href: 'services.html', label: 'Services', page: 'services' },
     { href: 'book.html', label: 'Book Now', page: 'book' },
     { href: 'about.html', label: 'About', page: 'about' },
@@ -239,7 +239,7 @@
       '<div class="wrap"><div class="glass footer-panel">' +
       '<div class="footer-grid">' +
       '<div>' + brandHtml() +
-      '<p style="margin-top:18px">Professional auto detailing and premium car care supplies — mobile or drop-off service in Florida, and products shipped nationwide.</p></div>' +
+      '<p style="margin-top:18px">We sell professional-grade car care products, shipped nationwide, and offer auto detailing services in Florida — mobile or drop-off.</p></div>' +
       '<div><h4>Explore</h4><ul>' +
       NAV.map(function (n) { return '<li><a href="' + n.href + '">' + n.label + '</a></li>'; }).join('') +
       '<li><a href="products.html?category=kits">Kits &amp; Bundles</a></li>' +
@@ -520,7 +520,7 @@
         else if (order === 'name') list.sort(function (a, b) { return a.name.localeCompare(b.name); });
         grid.innerHTML = list.map(function (p) { return productCard(p, data); }).join('');
         countEl.textContent = list.length + (list.length === 1 ? ' piece' : ' pieces');
-        titleEl.textContent = active === 'all' ? 'The Collection' : data.catNames[active];
+        titleEl.textContent = active === 'all' ? 'All Products' : data.catNames[active];
         initReveal(grid);
       }
 
