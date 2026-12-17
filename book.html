@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Detail | By Hailey</title>
+<meta name="description" content="Request a mobile or drop-off auto detailing appointment with By Hailey in Florida.">
+<meta name="theme-color" content="#070708">
+<meta property="og:site_name" content="By Hailey">
+<meta property="og:title" content="Book a Detail | By Hailey">
+<meta property="og:description" content="Request a mobile or drop-off auto detailing appointment with By Hailey in Florida.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/main.js" defer></script>
+</head>
+<body data-page="book">
+<main id="main">
+<section class="wrap section-tight">
+  <div class="glass page-hero reveal">
+    <span class="eyebrow">Book now</span>
+    <h1>Book a detail</h1>
+    <p class="lead">Tell us about your vehicle and when works for you. We&rsquo;ll confirm your appointment by text or email within one business day.</p>
+  </div>
+</section>
+
+<section class="wrap section-tight">
+  <div class="glass glass-pad reveal">
+    <form id="booking-form" class="form-grid" novalidate>
+      <div class="full"><label for="bk-service">Service</label><select class="field" id="bk-service" name="service" required></select></div>
+      <div><label for="bk-size">Vehicle size</label><select class="field" id="bk-size" name="size" required></select></div>
+      <div><label for="bk-year">Year</label><input id="bk-year" name="year" type="text" inputmode="numeric" maxlength="4" required placeholder="2022"></div>
+      <div><label for="bk-make">Make</label><input id="bk-make" name="make" type="text" maxlength="40" required placeholder="Toyota"></div>
+      <div><label for="bk-model">Model</label><input id="bk-model" name="model" type="text" maxlength="40" required placeholder="RAV4"></div>
+      <div class="full"><label for="bk-color">Color <span class="muted" style="letter-spacing:.1em;text-transform:none">(optional)</span></label><input id="bk-color" name="color" type="text" maxlength="30"></div>
+
+      <div class="full"><label>Where should we detail it?</label>
+        <div class="choice-row">
+          <label class="choice"><input type="radio" name="location" value="mobile" checked><span><b>Mobile</b>We come to your home or office</span></label>
+          <label class="choice"><input type="radio" name="location" value="dropoff"><span><b>Drop-off</b>Bring your vehicle to us &mdash; we&rsquo;ll send the address when we confirm</span></label>
+        </div>
+      </div>
+      <div class="full" id="bk-address-row" style="display:contents">
+        <div class="full"><label for="bk-address">Street address</label><input id="bk-address" name="address" type="text" autocomplete="street-address" maxlength="160"></div>
+        <div><label for="bk-city">City</label><input id="bk-city" name="city" type="text" autocomplete="address-level2" maxlength="80"></div>
+        <div><label for="bk-zip">ZIP</label><input id="bk-zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" pattern="\d{5}" maxlength="5"></div>
+      </div>
+
+      <div><label for="bk-date1">Preferred date</label><input id="bk-date1" name="date1" type="date" required></div>
+      <div><label for="bk-time1">Preferred time</label><select class="field" id="bk-time1" name="time1"><option>Morning (8am&ndash;12pm)</option><option>Midday (11am&ndash;2pm)</option><option>Afternoon (12pm&ndash;5pm)</option></select></div>
+      <div><label for="bk-date2">Backup date <span class="muted" style="letter-spacing:.1em;text-transform:none">(optional)</span></label><input id="bk-date2" name="date2" type="date"></div>
+      <div><label for="bk-time2">Backup time</label><select class="field" id="bk-time2" name="time2"><option>Morning (8am&ndash;12pm)</option><option>Midday (11am&ndash;2pm)</option><option>Afternoon (12pm&ndash;5pm)</option></select></div>
+
+      <div class="full"><label>Add-ons <span class="muted" style="letter-spacing:.1em;text-transform:none">(optional)</span></label><div class="check-grid" id="bk-addons"></div></div>
+
+      <div><label for="bk-name">Full name</label><input id="bk-name" name="name" type="text" autocomplete="name" required maxlength="120"></div>
+      <div><label for="bk-phone">Phone</label><input id="bk-phone" name="phone" type="tel" autocomplete="tel" required maxlength="40"></div>
+      <div class="full"><label for="bk-email">Email</label><input id="bk-email" name="email" type="email" autocomplete="email" required maxlength="200"></div>
+      <div class="full"><label for="bk-notes">Anything we should know? <span class="muted" style="letter-spacing:.1em;text-transform:none">(optional)</span></label><textarea id="bk-notes" name="notes" maxlength="1000" style="min-height:100px" placeholder="Pet hair, stains, gate codes, parking details&hellip;"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="bk-website">Website</label><input id="bk-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+
+      <div class="full"><div class="estimate" id="booking-estimate" aria-live="polite"></div></div>
+      <div class="full">
+        <button class="btn" type="submit">Request booking</button>
+        <p class="form-status" id="booking-status" role="status" aria-live="polite"></p>
+        <p class="muted" style="font-size:.82rem;margin:0">No payment is taken now. Your estimate is confirmed once we&rsquo;ve reviewed your request. By booking you agree to our <a href="service-terms.html" style="border-bottom:1px solid var(--line)">Service Terms</a> and <a href="privacy.html" style="border-bottom:1px solid var(--line)">Privacy Policy</a>.</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+<noscript><div class="wrap"><p class="glass glass-pad center" style="margin-top:24px">Please enable JavaScript to use your shopping bag and checkout. You can also order by emailing <a href="mailto:info@byhaileyus.com">info@byhaileyus.com</a> or calling +1 (803) 986-1921.</p></div></noscript>
+</body>
+</html>

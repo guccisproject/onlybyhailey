@@ -1,0 +1,534 @@
+{
+  "currency": "usd",
+  "categories": [
+    {
+      "id": "kits",
+      "name": "Kits & Bundles"
+    },
+    {
+      "id": "wash",
+      "name": "Wash"
+    },
+    {
+      "id": "protection",
+      "name": "Shine & Protect"
+    },
+    {
+      "id": "wheels",
+      "name": "Wheels & Tires"
+    },
+    {
+      "id": "interior",
+      "name": "Interior"
+    },
+    {
+      "id": "tools",
+      "name": "Tools"
+    }
+  ],
+  "products": [
+    {
+      "id": "starter-wash-kit",
+      "name": "The Starter Wash Kit",
+      "category": "kits",
+      "price": 5600,
+      "badge": "Kit",
+      "featured": true,
+      "image": "photo-1575176647987-4c1a2e598950",
+      "alt": "Black and white gift box tied with a ribbon",
+      "credit": {
+        "name": "Max Anderson",
+        "username": "max_anderson"
+      },
+      "description": "Everything you need for a safe, swirl-free hand wash at home.",
+      "includes": [
+        "Diamond Foam Car Shampoo",
+        "Plush Wash Mitt Pair",
+        "Plush Microfiber Towel 6-Pack",
+        "Tire Shine Gel"
+      ],
+      "details": [
+        "Packed in our signature black box",
+        "Makes a great gift for new drivers"
+      ],
+      "compareAt": 6700
+    },
+    {
+      "id": "interior-refresh-kit",
+      "name": "The Interior Refresh Kit",
+      "category": "kits",
+      "price": 7200,
+      "badge": "Kit",
+      "featured": true,
+      "image": "photo-1759563871375-d5b140f6646e",
+      "alt": "White gift box tied with ribbon and sealed with wax",
+      "credit": {
+        "name": "Laura Chouette",
+        "username": "laurachouette"
+      },
+      "description": "Bring back that new-car feeling — dash, seats, carpets and scent, all in one box.",
+      "includes": [
+        "Interior Detailer Spray",
+        "Leather Cleaner & Conditioner Duo",
+        "Fabric & Carpet Shampoo",
+        "Interior Detailing Brush Trio",
+        "Black Diamond Air Freshener"
+      ],
+      "details": [
+        "Safe for leather, vinyl, plastic and fabric",
+        "Packed in our signature box"
+      ],
+      "compareAt": 8700
+    },
+    {
+      "id": "wheel-tire-kit",
+      "name": "The Wheel & Tire Kit",
+      "category": "kits",
+      "price": 4800,
+      "badge": "Kit",
+      "featured": false,
+      "image": "photo-1683647115932-b33455fe6a3e",
+      "alt": "A car being washed with a pressure washer",
+      "credit": {
+        "name": "Lorenzo Hamers",
+        "username": "lorenzohamers"
+      },
+      "description": "Cut through brake dust and finish with a rich, even tire shine.",
+      "includes": [
+        "Wheel & Rim Cleaner",
+        "Tire Shine Gel",
+        "Wheel Brush Set"
+      ],
+      "details": [
+        "Safe on painted, chrome and alloy wheels",
+        "Brushes reach behind spokes"
+      ],
+      "compareAt": 5700
+    },
+    {
+      "id": "shine-protect-kit",
+      "name": "The Shine & Protect Kit",
+      "category": "kits",
+      "price": 6800,
+      "badge": "Kit",
+      "featured": false,
+      "image": "photo-1674620213535-9b2a2553ef40",
+      "alt": "Two black and white gift boxes finished with bows",
+      "credit": {
+        "name": "Javier Miranda",
+        "username": "nuvaproductions"
+      },
+      "description": "Lock in gloss and protection between details, with streak-free glass to match.",
+      "includes": [
+        "Ceramic Spray Sealant",
+        "Quick Detailer Spray",
+        "Streak-Free Glass Cleaner",
+        "Plush Microfiber Towel 6-Pack"
+      ],
+      "details": [
+        "Up to 6 months of protection",
+        "Packed in our signature box"
+      ],
+      "compareAt": 8200
+    },
+    {
+      "id": "diamond-foam-shampoo",
+      "name": "Diamond Foam Car Shampoo",
+      "category": "wash",
+      "price": 1600,
+      "featured": true,
+      "image": "photo-1633014041037-f5446fb4ce99",
+      "alt": "Grey car covered in thick white soap suds",
+      "credit": {
+        "name": "mintosko",
+        "username": "mintosko"
+      },
+      "description": "A pH-neutral, high-foam shampoo that lifts dirt gently without stripping wax or coatings.",
+      "details": [
+        "16 fl oz — makes up to 30 washes",
+        "pH-neutral, wax- and coating-safe",
+        "Fresh, clean scent"
+      ]
+    },
+    {
+      "id": "snow-foam-cannon",
+      "name": "Snow Foam Cannon",
+      "category": "wash",
+      "price": 4200,
+      "featured": true,
+      "image": "photo-1608506375591-b90e1f955e4b",
+      "alt": "Person spraying thick foam onto a black sports car",
+      "credit": {
+        "name": "Andre Tan",
+        "username": "andredantan19"
+      },
+      "description": "Blankets your car in thick foam to loosen grit before you ever touch the paint.",
+      "details": [
+        "Fits most pressure washers (1/4 in. quick connect)",
+        "Adjustable spray fan and foam thickness",
+        "32 oz bottle"
+      ]
+    },
+    {
+      "id": "plush-wash-mitt",
+      "name": "Plush Wash Mitt Pair",
+      "category": "wash",
+      "price": 1400,
+      "featured": false,
+      "image": "photo-1694678505383-676d78ea3b96",
+      "alt": "Person washing a car by hand with a wash mitt",
+      "credit": {
+        "name": "Nik",
+        "username": "helloimnik"
+      },
+      "description": "Deep, soft microfiber chenille that pulls dirt away from the paint. One for upper panels, one for lower.",
+      "details": [
+        "Set of 2",
+        "Machine washable",
+        "Elastic cuff stays on your hand"
+      ]
+    },
+    {
+      "id": "clay-bar-kit",
+      "name": "Clay Bar Decon Kit",
+      "category": "wash",
+      "price": 2400,
+      "featured": false,
+      "image": "photo-1781890381002-8cdb499b406a",
+      "alt": "Hand washing a dark car covered in snow foam",
+      "credit": {
+        "name": "Sem Ramon",
+        "username": "ramonsem"
+      },
+      "description": "Removes bonded contaminants for paint that feels glass-smooth and takes wax better.",
+      "details": [
+        "2 clay bars + 16 oz clay lubricant",
+        "Includes a microfiber towel",
+        "Use after washing, before waxing"
+      ]
+    },
+    {
+      "id": "ceramic-spray-sealant",
+      "name": "Ceramic Spray Sealant",
+      "category": "protection",
+      "price": 3400,
+      "featured": true,
+      "image": "photo-1550565076-b2371ea1a324",
+      "alt": "Water beading on black car paint",
+      "credit": {
+        "name": "Tuomas Nylund",
+        "username": "tuomasnylund"
+      },
+      "description": "Spray on, wipe off. Deep gloss and serious water beading that lasts up to 6 months.",
+      "details": [
+        "16 fl oz",
+        "Up to 6 months of protection",
+        "Safe on paint, glass, trim and wheels"
+      ]
+    },
+    {
+      "id": "carnauba-paste-wax",
+      "name": "Carnauba Paste Wax",
+      "category": "protection",
+      "price": 2800,
+      "featured": false,
+      "image": "photo-1708805282706-f44730b7e527",
+      "alt": "A man waxing a car in a garage",
+      "credit": {
+        "name": "Zac Nielson",
+        "username": "zacherynielson"
+      },
+      "description": "A classic warm, wet-look shine from premium carnauba. Easy on, easy off.",
+      "details": [
+        "8 oz tin with applicator pad",
+        "Lasts 6–8 weeks",
+        "Great over sealants for extra depth"
+      ]
+    },
+    {
+      "id": "quick-detailer-spray",
+      "name": "Quick Detailer Spray",
+      "category": "protection",
+      "price": 1400,
+      "featured": false,
+      "image": "photo-1666009419871-c8bee023574e",
+      "alt": "Detailer holding a spray bottle",
+      "credit": {
+        "name": "Dylan Calluy",
+        "username": "dylancalluy"
+      },
+      "description": "Wipe away dust, fingerprints and water spots between washes and boost your gloss in minutes.",
+      "details": [
+        "16 fl oz",
+        "Streak-free on paint and glass",
+        "Adds slickness and shine"
+      ]
+    },
+    {
+      "id": "glass-cleaner",
+      "name": "Streak-Free Glass Cleaner",
+      "category": "protection",
+      "price": 1200,
+      "featured": false,
+      "image": "photo-1690022676526-2762ac826843",
+      "alt": "Close-up of a car's glossy side mirror",
+      "credit": {
+        "name": "Daniel Splisser",
+        "username": "collectedmomentsbydaniel"
+      },
+      "description": "Crystal-clear glass inside and out, with no haze, streaks or ammonia.",
+      "details": [
+        "16 fl oz",
+        "Ammonia-free, tint-safe",
+        "Works on mirrors and screens"
+      ]
+    },
+    {
+      "id": "headlight-restoration-kit",
+      "name": "Headlight Restoration Kit",
+      "category": "protection",
+      "price": 2400,
+      "featured": false,
+      "image": "photo-1616761879141-f485e5fed5df",
+      "alt": "Close-up of a car headlight",
+      "credit": {
+        "name": "Douglas Fehr",
+        "username": "roninfehr"
+      },
+      "description": "Restore cloudy, yellowed headlights to a clear, bright finish — and help keep them that way.",
+      "details": [
+        "Sanding discs, polish and UV sealant",
+        "Treats 2 headlights",
+        "About 30 minutes per light"
+      ]
+    },
+    {
+      "id": "wheel-rim-cleaner",
+      "name": "Wheel & Rim Cleaner",
+      "category": "wheels",
+      "price": 1800,
+      "featured": false,
+      "image": "photo-1565689876697-e467b6c54da2",
+      "alt": "Car wheel being washed",
+      "credit": {
+        "name": "Adrian Dascal",
+        "username": "dascal"
+      },
+      "description": "Dissolves brake dust and road grime fast. Spray, agitate and rinse.",
+      "details": [
+        "24 fl oz",
+        "Acid-free, safe on most finishes",
+        "Changes color as it works"
+      ]
+    },
+    {
+      "id": "tire-shine-gel",
+      "name": "Tire Shine Gel",
+      "category": "wheels",
+      "price": 1500,
+      "featured": true,
+      "image": "photo-1571335746824-742511d49bce",
+      "alt": "Four black vehicle tires",
+      "credit": {
+        "name": "Shadrach Warid",
+        "username": "shadrach_warid"
+      },
+      "description": "A rich, even satin-to-gloss finish that won't sling onto your paint.",
+      "details": [
+        "16 fl oz with applicator",
+        "Water-based, no-sling formula",
+        "Adjustable shine: one coat satin, two coats gloss"
+      ]
+    },
+    {
+      "id": "wheel-brush-set",
+      "name": "Wheel Brush Set",
+      "category": "wheels",
+      "price": 2400,
+      "featured": false,
+      "image": "photo-1708805282683-50a060eba80f",
+      "alt": "Person in a black glove cleaning a car tire with a brush",
+      "credit": {
+        "name": "Zac Nielson",
+        "username": "zacherynielson"
+      },
+      "description": "Three soft-bristle brushes for faces, barrels and lug nuts.",
+      "details": [
+        "Set of 3",
+        "Scratch-free bristles",
+        "Rubber-coated handles"
+      ]
+    },
+    {
+      "id": "interior-detailer",
+      "name": "Interior Detailer Spray",
+      "category": "interior",
+      "price": 1600,
+      "featured": false,
+      "image": "photo-1605437241278-c1806d14a4d9",
+      "alt": "Clean black and gray car interior",
+      "credit": {
+        "name": "Ján Vlačuha",
+        "username": "flowixxcom"
+      },
+      "description": "Cleans and protects dash, trim and screens with a clean matte finish — no greasy shine.",
+      "details": [
+        "16 fl oz",
+        "UV protection for plastics and vinyl",
+        "Light, fresh scent"
+      ]
+    },
+    {
+      "id": "leather-care-duo",
+      "name": "Leather Cleaner & Conditioner Duo",
+      "category": "interior",
+      "price": 2800,
+      "featured": true,
+      "image": "photo-1563986642669-49162177a0bc",
+      "alt": "Brown leather vehicle seat",
+      "credit": {
+        "name": "travis jones",
+        "username": "travisj"
+      },
+      "description": "Gently cleans, then nourishes leather to keep it soft and help prevent cracking.",
+      "details": [
+        "2 × 8 fl oz",
+        "Safe for finished leather",
+        "Non-greasy, natural finish"
+      ]
+    },
+    {
+      "id": "fabric-carpet-shampoo",
+      "name": "Fabric & Carpet Shampoo",
+      "category": "interior",
+      "price": 1800,
+      "featured": false,
+      "image": "photo-1732357624591-f2137085659b",
+      "alt": "Person cleaning a car interior with a cloth",
+      "credit": {
+        "name": "Muhammad Saad",
+        "username": "wallpaperbysaad"
+      },
+      "description": "Lifts stains, spills and odors from seats, carpets and floor mats.",
+      "details": [
+        "24 fl oz",
+        "Works by hand or in extractors",
+        "Low-foam, fast-drying"
+      ]
+    },
+    {
+      "id": "interior-brush-trio",
+      "name": "Interior Detailing Brush Trio",
+      "category": "interior",
+      "price": 1600,
+      "featured": false,
+      "image": "photo-1616196334411-1d8d09708ca6",
+      "alt": "Black leather car seat",
+      "credit": {
+        "name": "Erik Mclean",
+        "username": "introspectivedsgn"
+      },
+      "description": "Ultra-soft brushes for vents, seams, buttons and stitching.",
+      "details": [
+        "Set of 3 sizes",
+        "Scratch-free synthetic bristles",
+        "Great with interior detailer"
+      ]
+    },
+    {
+      "id": "black-diamond-freshener",
+      "name": "Black Diamond Air Freshener",
+      "category": "interior",
+      "price": 900,
+      "featured": false,
+      "image": "photo-1615192559550-100bd8c17b5f",
+      "alt": "Black and silver car door handle",
+      "credit": {
+        "name": "Jamaal Cooks",
+        "username": "jamaalcooksphoto"
+      },
+      "description": "Our signature scent — clean, crisp and just a little bit luxe.",
+      "details": [
+        "Vent clip, lasts up to 45 days",
+        "Black Diamond scent",
+        "Adjustable strength"
+      ]
+    },
+    {
+      "id": "microfiber-towels",
+      "name": "Plush Microfiber Towel 6-Pack",
+      "category": "tools",
+      "price": 2200,
+      "featured": true,
+      "image": "photo-1652898071113-087e84291968",
+      "alt": "Person cleaning a car with a microfiber towel",
+      "credit": {
+        "name": "Vladyslav Lytvyshchenko",
+        "username": "vladosek"
+      },
+      "description": "Soft, edgeless towels for buffing, drying and wiping without scratches.",
+      "details": [
+        "6 towels, 16 × 16 in.",
+        "Edgeless, scratch-free",
+        "Machine washable"
+      ]
+    },
+    {
+      "id": "xl-drying-towel",
+      "name": "XL Twisted-Loop Drying Towel",
+      "category": "tools",
+      "price": 2600,
+      "featured": false,
+      "image": "photo-1520340356584-f9917d1eea6f",
+      "alt": "Black and white photo of a black car",
+      "credit": {
+        "name": "Clément M.",
+        "username": "cmreflections"
+      },
+      "description": "Drinks up water in a single pass, so you can dry the whole car without water spots.",
+      "details": [
+        "25 × 36 in.",
+        "Twisted-loop microfiber",
+        "Holds up to 7× its weight in water"
+      ]
+    },
+    {
+      "id": "da-polisher",
+      "name": "Dual-Action Polisher",
+      "category": "tools",
+      "price": 11900,
+      "featured": false,
+      "image": "photo-1708805282676-0c15476eb8a2",
+      "alt": "A man working on a car in a garage",
+      "credit": {
+        "name": "Zac Nielson",
+        "username": "zacherynielson"
+      },
+      "description": "Remove swirls and light scratches safely at home. Includes cutting and finishing pads.",
+      "details": [
+        "6-speed, 900 W",
+        "Includes 2 pads and a backing plate",
+        "Beginner-friendly dual-action motion"
+      ]
+    },
+    {
+      "id": "engine-bay-degreaser",
+      "name": "Engine Bay Degreaser",
+      "category": "tools",
+      "price": 1600,
+      "featured": false,
+      "image": "photo-1552656967-7a0991a13906",
+      "alt": "Clean stainless engine bay",
+      "credit": {
+        "name": "Markus Spiske",
+        "username": "markusspiske"
+      },
+      "description": "Cuts grease and grime under the hood for a clean, like-new look.",
+      "details": [
+        "24 fl oz",
+        "Dilutable concentrate",
+        "Use on a cool engine only"
+      ]
+    }
+  ]
+}

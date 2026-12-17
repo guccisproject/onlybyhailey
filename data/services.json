@@ -1,0 +1,194 @@
+{
+  "sizes": [
+    {
+      "id": "sedan",
+      "name": "Sedan / Coupe"
+    },
+    {
+      "id": "suv",
+      "name": "SUV / Crossover"
+    },
+    {
+      "id": "truck",
+      "name": "Truck / Van / 3-Row"
+    }
+  ],
+  "packages": [
+    {
+      "id": "express-wash",
+      "name": "Express Wash & Wax",
+      "prices": [
+        4500,
+        5500,
+        6500
+      ],
+      "time": "About 1 hour",
+      "image": "photo-1781890381002-8cdb499b406a",
+      "alt": "Car covered in snow foam during a hand wash",
+      "credit": {
+        "name": "Sem Ramon",
+        "username": "ramonsem"
+      },
+      "summary": "A quick, careful hand wash that keeps your car looking sharp between details.",
+      "includes": [
+        "Foam pre-wash and two-bucket hand wash",
+        "Wheels, tires and wheel wells cleaned",
+        "Spray wax for gloss and protection",
+        "Windows cleaned inside and out",
+        "Tires dressed"
+      ]
+    },
+    {
+      "id": "interior-detail",
+      "name": "Interior Detail",
+      "prices": [
+        12000,
+        14000,
+        16000
+      ],
+      "time": "2–3 hours",
+      "image": "photo-1605437241278-c1806d14a4d9",
+      "alt": "Clean black and gray car interior",
+      "credit": {
+        "name": "Ján Vlačuha",
+        "username": "flowixxcom"
+      },
+      "summary": "A deep clean of every surface you touch, sit on and breathe in.",
+      "includes": [
+        "Thorough vacuum, including trunk",
+        "Seats, carpets and mats shampooed or conditioned",
+        "Dash, console, vents and door panels detailed",
+        "Interior glass and screens cleaned",
+        "Light odor neutralizing"
+      ]
+    },
+    {
+      "id": "exterior-detail",
+      "name": "Exterior Detail",
+      "prices": [
+        14000,
+        16000,
+        18000
+      ],
+      "time": "2–3 hours",
+      "image": "photo-1550565076-b2371ea1a324",
+      "alt": "Water beading on black car paint",
+      "credit": {
+        "name": "Tuomas Nylund",
+        "username": "tuomasnylund"
+      },
+      "summary": "Decontaminate, protect and shine — paint that looks deep and feels smooth.",
+      "includes": [
+        "Foam pre-wash and hand wash",
+        "Clay bar decontamination",
+        "Ceramic sealant — up to 6 months of protection",
+        "Wheels deep-cleaned and tires dressed",
+        "Trim, glass and door jambs cleaned"
+      ]
+    },
+    {
+      "id": "full-detail",
+      "name": "Signature Full Detail",
+      "prices": [
+        22000,
+        25000,
+        28000
+      ],
+      "time": "4–5 hours",
+      "badge": "Most popular",
+      "image": "photo-1526459915562-c5ca724b1d02",
+      "alt": "Close-up of a glossy black vehicle",
+      "credit": {
+        "name": "Andras Vas",
+        "username": "wasdrew"
+      },
+      "summary": "Our complete inside-and-out treatment. The one that makes you look back at your car in the parking lot.",
+      "includes": [
+        "Everything in the Interior Detail",
+        "Everything in the Exterior Detail",
+        "Engine bay wipe-down",
+        "Final inspection and quality walk-around"
+      ]
+    },
+    {
+      "id": "paint-correction",
+      "name": "Paint Correction",
+      "prices": [
+        35000,
+        40000,
+        45000
+      ],
+      "time": "6–8 hours",
+      "from": true,
+      "image": "photo-1708805282676-0c15476eb8a2",
+      "alt": "A detailer working on a car in a garage",
+      "credit": {
+        "name": "Zac Nielson",
+        "username": "zacherynielson"
+      },
+      "summary": "Machine polishing that removes swirls, haze and light scratches to restore clarity and depth.",
+      "includes": [
+        "Full wash and decontamination",
+        "One-step machine polish (multi-step available)",
+        "Paint-safe protection afterward",
+        "Before-and-after paint inspection"
+      ]
+    },
+    {
+      "id": "ceramic-coating",
+      "name": "Ceramic Coating",
+      "prices": [
+        75000,
+        85000,
+        95000
+      ],
+      "time": "1–2 days",
+      "from": true,
+      "image": "photo-1520340356584-f9917d1eea6f",
+      "alt": "Black and white photo of a black car",
+      "credit": {
+        "name": "Clément M.",
+        "username": "cmreflections"
+      },
+      "summary": "Long-term protection with incredible gloss, water beading and easier cleaning for years.",
+      "includes": [
+        "Full decontamination and one-step paint correction",
+        "Professional-grade ceramic coating on paint",
+        "Wheels and glass coated",
+        "Aftercare guide and follow-up check"
+      ]
+    }
+  ],
+  "addons": [
+    {
+      "id": "pet-hair",
+      "name": "Pet hair removal",
+      "price": 3500
+    },
+    {
+      "id": "headlights",
+      "name": "Headlight restoration",
+      "price": 6000
+    },
+    {
+      "id": "engine-bay",
+      "name": "Engine bay deep clean",
+      "price": 4500
+    },
+    {
+      "id": "odor",
+      "name": "Odor treatment",
+      "price": 4000
+    },
+    {
+      "id": "seat-shampoo",
+      "name": "Extra seat & carpet extraction",
+      "price": 5000
+    },
+    {
+      "id": "clay",
+      "name": "Clay bar decontamination",
+      "price": 4000
+    }
+  ]
+}
