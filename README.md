@@ -1,6 +1,6 @@
 # By Hailey — Website
 
-Website for **By Hailey Inc.** (Florida · Business ID 10069166 · info@byhaileyus.com · +1 (803) 986-1921).
+Website for **By Hailey Inc.** (Florida · Business ID 10069166 · info@byhailey.us.com · +1 (803) 986-1921).
 It offers mobile and drop-off **auto detailing services** and an online **shop for car care supplies**.
 
 It's a fully static site for **GitHub Pages**, with no server to run.
@@ -28,14 +28,14 @@ It's a fully static site for **GitHub Pages**, with no server to run.
 
 1. In this repository, go to **Settings → Pages**.
 2. Set **Source** to *Deploy from a branch*, choose **`main`** and **`/ (root)`**, and click **Save**.
-3. Under **Custom domain**, enter `byhaileyus.com` and click **Save**. The `CNAME` file is already in the repository.
+3. Under **Custom domain**, enter `byhailey.us.com` and click **Save**. The `CNAME` file is already in the repository.
 4. Once the DNS check passes (step 2), tick **Enforce HTTPS**.
 
 GitHub Pages is only free for **public** repositories unless you have a paid GitHub plan.
 
-## 2. Point byhaileyus.com at GitHub (Porkbun)
+## 2. Point byhailey.us.com at GitHub (Porkbun)
 
-In Porkbun, go to **Domain Management → byhaileyus.com → DNS**. Delete the default parking records for the main domain and `www` (ALIAS, `*` CNAME, and A records), then add:
+In Porkbun, go to **Domain Management → byhailey.us.com → DNS**. Delete the default parking records for the main domain and `www` (ALIAS, `*` CNAME, and A records), then add:
 
 | Type | Host | Answer |
 | --- | --- | --- |
@@ -45,17 +45,17 @@ In Porkbun, go to **Domain Management → byhaileyus.com → DNS**. Delete the d
 | A | *(blank)* | `185.199.111.153` |
 | CNAME | `www` | `guccisproject.github.io` |
 
-Leave any **MX** or **TXT** records alone. Those are for your info@byhaileyus.com email. DNS changes can take up to a few hours to spread.
+Leave any **MX** or **TXT** records alone. Those are for your info@byhailey.us.com email. DNS changes can take up to a few hours to spread.
 
 ## 3. Receive orders, bookings and messages (Formspree, free)
 
 The contact form, booking requests, and bag order requests are all delivered by email through Formspree.
 
-1. Create a free account at <https://formspree.io> using info@byhaileyus.com, and create a form.
+1. Create a free account at <https://formspree.io> using info@byhailey.us.com, and create a form.
 2. Copy the form ID, the part after `/f/` in the form's address (for example `xyzabcde`).
 3. In `js/main.js`, set `var FORMSPREE_FORM_ID = 'xyzabcde';`, then commit.
 
-Until then, each form opens the customer's email app with their message ready to send to info@byhaileyus.com.
+Until then, each form opens the customer's email app with their message ready to send to info@byhailey.us.com.
 
 **Booking requests** arrive with a number like `BH-B261217-AB12`. Each one includes:
 - the service, vehicle size, vehicle, and add-ons

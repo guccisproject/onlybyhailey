@@ -5,7 +5,7 @@
 
   var BUSINESS = {
     name: 'By Hailey Inc.',
-    email: 'info@byhaileyus.com',
+    email: 'info@byhailey.us.com',
     phone: '+1 (803) 986-1921',
     phoneHref: '+18039861921',
     city: 'Florida',
@@ -13,7 +13,7 @@
   };
 
   // Contact form, order requests and booking requests are delivered via Formspree (https://formspree.io).
-  // Create a form for info@byhaileyus.com and paste its ID here, e.g. 'xyzabcde'.
+  // Create a form for info@byhailey.us.com and paste its ID here, e.g. 'xyzabcde'.
   // Until this is set, both forms open the visitor's email app instead.
   var FORMSPREE_FORM_ID = '';
   var MAX_QTY = 10;

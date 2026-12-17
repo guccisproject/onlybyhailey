@@ -9,7 +9,7 @@
  * Setup (Cloudflare dashboard → Workers & Pages → your worker):
  *   Settings → Variables and Secrets → add a SECRET named STRIPE_SECRET_KEY
  *   (your Stripe secret key, sk_live_… or sk_test_…).
- *   Optional plain-text variable SITE_URL (defaults to https://byhaileyus.com).
+ *   Optional plain-text variable SITE_URL (defaults to https://byhailey.us.com).
  */
 
 // ---- Shipping (edit these to change your rates; amounts are in cents) --------
@@ -22,7 +22,7 @@ const EXPRESS_SHIPPING = 1495;           // $14.95
 const MAX_QTY_PER_ITEM = 10;
 // -----------------------------------------------------------------------------
 
-const DEFAULT_SITE_URL = 'https://byhaileyus.com';
+const DEFAULT_SITE_URL = 'https://byhailey.us.com';
 
 export default {
   async fetch(request, env) {
